@@ -1,0 +1,4 @@
+/* Phông chữ cho Vince UI Library. Cả hai đều theo giấy phép OFL, được chép kèm sản phẩm (giấy phép nằm trong css/fonts/).
+   Thân bài ưu tiên "SVN-Avenir Next" nếu dự án tự nạp phông này. Đó là phông bản quyền: không đưa vào repo hay web công khai. */
+@font-face { font-family: "Montserrat"; font-weight: 100 900; font-display: swap; src: url("fonts/Montserrat-Variable.ttf") format("truetype"); }
+@font-face { font-family: "Anton"; font-display: swap; src: url("fonts/Anton-Regular.ttf") format("truetype"); }

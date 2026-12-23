@@ -1,0 +1,46 @@
+<!DOCTYPE html><html lang="vi" class="ui-root" data-theme="night"><head><title>Portal mẫu · Vince UI Library</title><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="viewport" content="width=device-width, initial-scale=1"><script>try{var t=localStorage.getItem("ui.theme");if(t)document.documentElement.dataset.theme=t}catch(e){}</script><link rel="stylesheet" href="../css/all.css"></head><body><div class="ui-ambient"><i></i><i></i><i></i></div>
+<div class="ui-shell">
+  <aside class="ui-sidebar ui-panel">
+    <div class="ui-logo"><span class="ui-grad">Nhịp</span></div>
+    <nav class="ui-nav" aria-label="Chính">
+      <a href="#" aria-current="page"><i data-i="home"></i>Tổng quan</a><a href="#"><i data-i="task"></i>Việc của tôi<span class="ui-count">8</span></a><a href="#"><i data-i="cal"></i>Lịch</a><a href="#"><i data-i="folder"></i>Dự án</a><a href="#"><i data-i="users"></i>Thành viên</a>
+      <span class="ui-nav-title">Dự án đang mở</span><a href="#">Hội thảo tháng 1</a><a href="#">Đổi trang chủ</a><a href="#">Bộ tài liệu nội bộ</a>
+    </nav>
+    <div style="margin-top:auto" class="ui-nav"><a href="#"><i data-i="gear"></i>Cài đặt</a></div>
+  </aside>
+  <main class="ui-main">
+    <header class="ui-topbar ui-panel">
+      <button class="ui-btn ui-btn--ghost ui-btn--icon ui-only-mobile" data-sidebar aria-label="Mở menu"><i data-i="menu"></i></button>
+      <label class="ui-search ui-grow" style="max-width:420px"><i data-i="search"></i><input class="ui-input" type="search" placeholder="Tìm việc, dự án, người" aria-label="Tìm kiếm"></label>
+      <span class="ui-row is-nowrap" style="margin-left:auto"><button class="ui-btn ui-btn--ghost ui-btn--icon ui-tip" data-tip="Thông báo" aria-label="Thông báo"><i data-i="bell"></i></button>
+      <span class="ui-menu-wrap"><button class="ui-btn ui-btn--ghost ui-btn--icon" data-menu aria-expanded="false" aria-label="Tài khoản"><span class="ui-avatar">AN</span></button><div class="ui-menu" hidden><a href="#"><i data-i="user"></i>Hồ sơ</a><a href="#"><i data-i="gear"></i>Cài đặt</a><button class="is-danger"><i data-i="x"></i>Đăng xuất</button></div></span></span>
+    </header>
+    <div class="ui-page-head"><div><h1 class="ui-h1">Chào An, hôm nay có 3 việc đến hạn</h1><p class="ui-muted">Thứ Tư, 23 tháng 12</p></div><button class="ui-btn ui-btn--primary" data-open="#moi"><i data-i="plus"></i>Tạo việc</button></div>
+    <div class="ui-split">
+      <section class="ui-panel ui-pad">
+        <div class="ui-panel-head"><h2 class="ui-h3">Việc của tôi</h2><div class="ui-seg" role="tablist"><button role="tab" aria-selected="true" aria-controls="t1">Tuần này</button><button role="tab" aria-selected="false" aria-controls="t2">Đã xong</button></div></div>
+        <div id="t1" class="ui-table-wrap"><table class="ui-table"><thead><tr><th>Việc</th><th>Dự án</th><th>Người làm</th><th>Hạn</th><th>Trạng thái</th><th></th></tr></thead><tbody>
+          <tr><td><b>Chốt danh sách diễn giả</b></td><td class="ui-muted">Hội thảo tháng 1</td><td><span class="ui-avatars"><span class="ui-avatar ui-avatar--sm">AN</span><span class="ui-avatar ui-avatar--sm" style="--av:var(--warning-rgb)">BL</span></span></td><td class="ui-num">Hôm nay</td><td><span class="ui-badge ui-badge--danger">Trễ hạn</span></td><td><button class="ui-btn ui-btn--ghost ui-btn--sm ui-btn--icon" aria-label="Thêm"><i data-i="dots"></i></button></td></tr>
+          <tr class="is-active"><td><b>Viết nội dung trang giới thiệu</b></td><td class="ui-muted">Đổi trang chủ</td><td><span class="ui-avatar ui-avatar--sm">AN</span></td><td class="ui-num">24/12</td><td><span class="ui-badge ui-badge--primary">Đang làm</span></td><td><button class="ui-btn ui-btn--ghost ui-btn--sm ui-btn--icon" aria-label="Thêm"><i data-i="dots"></i></button></td></tr>
+          <tr><td><b>Duyệt mẫu thư mời</b></td><td class="ui-muted">Hội thảo tháng 1</td><td><span class="ui-avatar ui-avatar--sm" style="--av:var(--success-rgb)">MK</span></td><td class="ui-num">25/12</td><td><span class="ui-badge ui-badge--warning">Chờ duyệt</span></td><td><button class="ui-btn ui-btn--ghost ui-btn--sm ui-btn--icon" aria-label="Thêm"><i data-i="dots"></i></button></td></tr>
+          <tr><td><b>Gom tài liệu cho người mới</b></td><td class="ui-muted">Bộ tài liệu nội bộ</td><td><span class="ui-avatar ui-avatar--sm">AN</span></td><td class="ui-num">26/12</td><td><span class="ui-badge">Chưa làm</span></td><td><button class="ui-btn ui-btn--ghost ui-btn--sm ui-btn--icon" aria-label="Thêm"><i data-i="dots"></i></button></td></tr>
+          <tr><td><b>Kiểm tra form đăng ký</b></td><td class="ui-muted">Đổi trang chủ</td><td><span class="ui-avatar ui-avatar--sm" style="--av:var(--info-rgb)">TV</span></td><td class="ui-num">27/12</td><td><span class="ui-badge ui-badge--success">Xong</span></td><td><button class="ui-btn ui-btn--ghost ui-btn--sm ui-btn--icon" aria-label="Thêm"><i data-i="dots"></i></button></td></tr>
+        </tbody></table></div>
+        <div id="t2" hidden><div class="ui-empty"><i data-i="task"></i><b>Chưa có việc nào xong tuần này</b><span class="ui-muted">Việc đánh dấu xong sẽ hiện ở đây.</span></div></div>
+        <div class="ui-row ui-between" style="margin-top:14px"><span class="ui-small ui-muted">5 trên 18 việc</span><nav class="ui-pages" aria-label="Trang"><a href="#" aria-current="page">1</a><a href="#">2</a><a href="#">3</a><a href="#">4</a></nav></div>
+      </section>
+      <div class="ui-stack">
+        <section class="ui-panel ui-pad"><div class="ui-panel-head"><h2 class="ui-h3">Lịch hôm nay</h2><a href="#" class="ui-link ui-small">Mở lịch</a></div>
+          <ul class="ui-list"><li><span class="ui-num ui-muted" style="width:46px">09:00</span><span class="ui-grow"><b>Họp đầu ngày</b><br><span class="ui-small ui-muted">15 phút, phòng Sen</span></span></li><li><span class="ui-num ui-muted" style="width:46px">10:30</span><span class="ui-grow"><b>Duyệt thiết kế trang chủ</b><br><span class="ui-small ui-muted">Bích Lan, Minh Khôi</span></span><span class="ui-badge ui-badge--info">Online</span></li><li><span class="ui-num ui-muted" style="width:46px">15:00</span><span class="ui-grow"><b>Gọi nhà in</b><br><span class="ui-small ui-muted">Chốt số lượng</span></span></li></ul></section>
+        <section class="ui-panel ui-pad"><h2 class="ui-h3" style="margin-bottom:14px">Tiến độ dự án</h2><div class="ui-stack">
+          <div><div class="ui-row ui-between ui-small"><b>Hội thảo tháng 1</b><span class="ui-num ui-muted">62%</span></div><div class="ui-progress" style="--v:62%;margin-top:6px"><i></i></div></div>
+          <div><div class="ui-row ui-between ui-small"><b>Đổi trang chủ</b><span class="ui-num ui-muted">85%</span></div><div class="ui-progress ui-progress--success" style="--v:85%;margin-top:6px"><i></i></div></div>
+          <div><div class="ui-row ui-between ui-small"><b>Bộ tài liệu nội bộ</b><span class="ui-num ui-muted">18%</span></div><div class="ui-progress ui-progress--warning" style="--v:18%;margin-top:6px"><i></i></div></div></div></section>
+      </div>
+    </div>
+    <section class="ui-panel ui-pad"><div class="ui-panel-head"><h2 class="ui-h3">Việc xong theo ngày</h2><span class="ui-small ui-muted">Tuần này, cả nhóm</span></div><div class="ui-bars" style="--h:150px"><div><span>6</span><i style="--v:40"></i>T2</div><div><span>9</span><i style="--v:60"></i>T3</div><div class="is-active"><span>12</span><i style="--v:80"></i>T4</div><div><span>4</span><i style="--v:27"></i>T5</div><div><span>2</span><i style="--v:13"></i>T6</div></div></section>
+  </main>
+</div>
+<dialog class="ui-modal" id="moi" aria-labelledby="moi-t"><form method="dialog" class="ui-stack" onsubmit="UI.toast('Đã tạo việc')"><div class="ui-row ui-between"><h2 class="ui-h2" id="moi-t">Tạo việc</h2><button type="button" class="ui-btn ui-btn--ghost ui-btn--icon ui-btn--sm" data-close aria-label="Đóng"><i data-i="x"></i></button></div>
+<label class="ui-field"><span class="ui-label">Tên việc</span><input class="ui-input" required placeholder="Ví dụ: Gửi thư mời diễn giả"></label><div class="ui-grid" style="--min:180px"><label class="ui-field"><span class="ui-label">Dự án</span><span class="ui-select"><select class="ui-input"><option>Hội thảo tháng 1</option><option>Đổi trang chủ</option></select></span></label><label class="ui-field"><span class="ui-label">Hạn</span><input class="ui-input" type="date" value="2026-12-24"></label></div><label class="ui-check"><input type="checkbox" checked>Nhắc tôi trước một ngày</label><div class="ui-row" style="justify-content:flex-end"><button type="button" class="ui-btn" data-close>Huỷ</button><button class="ui-btn ui-btn--primary">Tạo việc</button></div></form></dialog>
+<script src="../ui.js"></script><script src="demo.js"></script></body></html>
